@@ -2,13 +2,12 @@
 <!-- 🌌 PURPLE DREAM HEADER -->
 <!-- ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=180&color=0D1117&text=GROWING%20WITH%20CODE&fontColor=C084FC&fontSize=42&desc=A%20quiet%20place%20to%20grow&descColor=DDD6FE" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&height=200&color=0D1117&text=GROWING%20WITH%20CODE&fontColor=C084FC&fontSize=44&desc=A%20quiet%20place%20to%20grow&descColor=DDD6FE&descSize=20&descPadding=25"/>
 </p>
 
 
 <p align="center">
   <b>💜 Growing Frontend Developer</b><br>
-  &nbsp;<br>
   <sub>배우며 잔디를 심고, 하나씩 만들어가고 있어요</sub>
 </p>
 
